@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Edu QLD Hand", sans;
+}
+
+.top {
+    background-color: #df74b1;
+    padding: 15px;
+}
+
+.section1 {
+    background-color: #efc2dc;
+    display: flex;
+    flex-direction: row;
+    padding: 25px;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+.text {
+    max-width: 300px;
+}
+
+.section1 img {
+    width: 300px;
+    height: auto;
+}
+
+.projects {
+    background-color: #f1dee9;
+    display: flex;
+    flex-direction: row;
+    padding: 25px;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+.projects img {
+    max-width: 150px;
+    position: absolute;
+    width: 170px;
+    height: 130px;
+    object-fit: cover;
+    padding: 8px 8px 25px 8px;
+    background-color: white;
+    box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.pictures {
+    position: relative;
+    height: 420px;
+    width: 300px;
+}
+
+.imgone {
+    top: 10px;
+    left: 15px;
+    transform: rotate(-8deg);
+    z-index: 1;
+}
+
+.imgtwo {
+    top: 130px;
+    left: 85px;
+    transform: rotate(7deg);
+    z-index: 2;
+}
+
+.imgthree {
+    top: 260px;
+    left: 25px;
+    transform: rotate(-5deg);
+    z-index: 3;
+}
+
+.projects img:hover {
+    transform: rotate(0deg) scale(1.1);
+    z-index: 10;
+    transition: 0.3s ease;
+}
+
+.photo {
+    display: flex;
+    justify-content: center;
+    gap: 10px
+}
+
+.photo img {
+    height: 150px;
+    width: auto;
+}
+
+footer {
+    background-color:#e4a5c9;
+    text-align: center;
+    padding: 10px;
+}
